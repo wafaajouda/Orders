@@ -31,6 +31,7 @@ namespace Orders.Infrastructure.Services.Users
         {
             var user = _mapper.Map<User>(dto);
             user.UserName = dto.PhoneNumber;
+            user.Email = dto.FullName;
             await _userManager.CreateAsync(user, dto.Password);
             return user.Id;
         }

@@ -16,10 +16,15 @@ namespace Orders.Infrastructure.AutoMapper
             CreateMap<CreateCategoryDto, Category>();
             CreateMap<UpdateCategoryDto, Category>();
 
-
+            
             CreateMap<User, UserViewModel>();
             CreateMap<CreateUserDto, User>();
             CreateMap<UpdateUserDto, User>();
+
+
+            CreateMap<CreateResturantDto, Resturant>();
+            CreateMap<Resturant, ResturantViewModel>();
+
         }
     }
 }
